@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Web development and practical data analytics services by Aaron Brian." data-i18n-content="meta.services">
+    <title>Services | Aaron Brian</title>
+
+    <link rel="stylesheet" href="../css/main.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="../js/language.js" defer></script>
+    <script src="../js/motion.js" defer></script>
+</head>
+
+<body class="dark-page services-page" data-title-key="page.services">
+    <header class="header">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                aaronb.dev <span>| Portofolio</span>
+            </a>
+
+            <nav class="navigation" aria-label="Primary navigation" data-i18n-aria="services.navigation">
+                <a href="../index.html" data-i18n="nav.home">Home</a>
+                <a href="about.html" data-i18n="nav.about">About</a>
+                <a href="experience.html" data-i18n="nav.experience">Experience</a>
+                <a href="projects.html" data-i18n="nav.projects">Projects</a>
+                <a href="services.html" class="active" aria-current="page" data-i18n="nav.services">Services</a>
+                <a href="contact.html" data-i18n="nav.contact">Contact</a>
+            </nav>
+
+            <div class="language-switch" role="group" aria-label="Choose language" data-i18n-aria="language.switcher">
+                <button type="button" class="is-active" data-language="en" aria-pressed="true" data-i18n-aria="language.english">EN</button>
+                <button type="button" data-language="id" aria-pressed="false" data-i18n-aria="language.indonesian">ID</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="services-main">
+        <section class="services-hero" aria-labelledby="services-title">
+            <div class="container services-hero-layout">
+                <div class="services-hero-copy">
+                    <p class="services-eyebrow" data-i18n="services.hero.eyebrow">WHAT I OFFER</p>
+                    <h1 id="services-title">
+                        <span data-i18n="services.hero.titlePrefix">Services &amp;</span>
+                        <span class="services-heading-highlight" data-i18n="services.hero.titleHighlight">Solutions</span>
+                    </h1>
+                    <p class="services-hero-description" data-i18n="services.hero.description">
+                        I provide web development and data analytics solutions designed to help businesses improve their digital presence, organize information, and make better decisions.
+                    </p>
+                </div>
+
+                <div class="services-hero-visual" aria-hidden="true">
+                    <div class="services-hero-orbit services-hero-orbit--outer"></div>
+                    <div class="services-hero-orbit services-hero-orbit--inner"></div>
+                    <svg class="services-hero-diagram" viewBox="0 0 480 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M75 92H172L220 140H315L375 80" stroke="url(#hero-line)" stroke-width="2"/>
+                        <path d="M98 272H185L236 221H330L390 278" stroke="#31517B" stroke-width="2" stroke-dasharray="5 8"/>
+                        <circle cx="75" cy="92" r="7" fill="#75AAFF"/>
+                        <circle cx="220" cy="140" r="7" fill="#75AAFF"/>
+                        <circle cx="375" cy="80" r="7" fill="#75AAFF"/>
+                        <circle cx="98" cy="272" r="6" fill="#43D4CF"/>
+                        <circle cx="236" cy="221" r="6" fill="#43D4CF"/>
+                        <circle cx="390" cy="278" r="6" fill="#43D4CF"/>
+                        <rect x="150" y="92" width="188" height="150" rx="18" fill="#111B2E" stroke="#38557D"/>
+                        <rect x="150.5" y="92.5" width="187" height="35" rx="17.5" fill="#17243A" stroke="#38557D"/>
+                        <circle cx="169" cy="110" r="3" fill="#75AAFF"/>
+                        <circle cx="181" cy="110" r="3" fill="#4F678B"/>
+                        <circle cx="193" cy="110" r="3" fill="#4F678B"/>
+                        <rect x="169" y="144" width="46" height="35" rx="8" fill="#1C3150"/>
+                        <rect x="224" y="144" width="96" height="35" rx="8" fill="#172A45"/>
+                        <rect x="169" y="188" width="151" height="37" rx="8" fill="#14243B"/>
+                        <path d="M179 211L194 201L207 207L222 194L237 199L251 190" stroke="#75AAFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <defs>
+                            <linearGradient id="hero-line" x1="75" y1="92" x2="375" y2="80" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#43D4CF"/>
+                                <stop offset="1" stop-color="#75AAFF"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span class="services-hero-visual-label" data-i18n="services.hero.visualLabel">WEB · DATA · INSIGHT</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section" id="web-development" aria-labelledby="web-development-title">
+            <div class="container">
+                <div class="services-section-heading">
+                    <div>
+                        <p class="services-eyebrow" data-i18n="services.web.eyebrow">01 / WEB DEVELOPMENT</p>
+                        <h2 id="web-development-title" data-i18n="services.web.title">Web Development</h2>
+                    </div>
+                    <p data-i18n="services.web.intro">Thoughtful websites and web applications built around the needs of your business and the people who use them.</p>
+                </div>
+
+                <div class="service-card-grid">
+                    <article class="service-card">
+                        <div class="service-card-visual service-photo-strip service-photo-strip--web service-photo-strip--first" aria-hidden="true"></div>
+                        <div class="service-card-body">
+                            <div class="service-card-heading">
+                                <span class="service-card-number">01</span>
+                                <h3 data-i18n="services.web.business.title">Business Website</h3>
+                            </div>
+                            <p data-i18n="services.web.business.description">A clear, responsive online presence that presents your business professionally and makes it easy for visitors to understand what you offer.</p>
+                            <ul class="service-card-list">
+                                <li data-i18n="services.web.business.point1">Company profile websites</li>
+                                <li data-i18n="services.web.business.point2">Business landing pages</li>
+                                <li data-i18n="services.web.business.point3">Responsive design and professional presentation</li>
+                            </ul>
+                            <div class="service-card-tags" aria-label="Technologies and focus" data-i18n-aria="services.technologies">
+                                <span>HTML</span><span>CSS</span><span data-i18n="services.tag.responsive">Responsive design</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card-visual service-photo-strip service-photo-strip--web service-photo-strip--middle" aria-hidden="true"></div>
+                        <div class="service-card-body">
+                            <div class="service-card-heading">
+                                <span class="service-card-number">02</span>
+                                <h3 data-i18n="services.web.application.title">Custom Web Application</h3>
+                            </div>
+                            <p data-i18n="services.web.application.description">Purpose-built web tools that organize workflows and information, with features shaped to fit your requirements.</p>
+                            <ul class="service-card-list">
+                                <li data-i18n="services.web.application.point1">Custom web applications and interactive dashboards</li>
+                                <li data-i18n="services.web.application.point2">Create, read, update, and delete (CRUD) workflows</li>
+                                <li data-i18n="services.web.application.point3">Firebase Authentication and Firestore when appropriate</li>
+                                <li data-i18n="services.web.application.point4">User-friendly data management systems</li>
+                            </ul>
+                            <div class="service-card-tags" aria-label="Technologies and focus" data-i18n-aria="services.technologies">
+                                <span>JavaScript</span><span>Firebase</span><span>Firestore</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card-visual service-photo-strip service-photo-strip--web service-photo-strip--last" aria-hidden="true"></div>
+                        <div class="service-card-body">
+                            <div class="service-card-heading">
+                                <span class="service-card-number">03</span>
+                                <h3 data-i18n="services.web.portfolio.title">Personal &amp; Portfolio Website</h3>
+                            </div>
+                            <p data-i18n="services.web.portfolio.description">A polished, multi-page digital profile that showcases your work, experience, and personal brand across screen sizes.</p>
+                            <ul class="service-card-list">
+                                <li data-i18n="services.web.portfolio.point1">Personal branding websites</li>
+                                <li data-i18n="services.web.portfolio.point2">Professional portfolios</li>
+                                <li data-i18n="services.web.portfolio.point3">Multi-page, responsive, modern interfaces</li>
+                            </ul>
+                            <div class="service-card-tags" aria-label="Technologies and focus" data-i18n-aria="services.technologies">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section services-analytics-section" id="data-analytics" aria-labelledby="data-analytics-title">
+            <div class="container">
+                <div class="services-section-heading">
+                    <div>
+                        <p class="services-eyebrow" data-i18n="services.data.eyebrow">02 / DATA ANALYTICS &amp; SOLUTIONS</p>
+                        <h2 id="data-analytics-title" data-i18n="services.data.title">Data Analytics &amp; Solutions</h2>
+                    </div>
+                    <p data-i18n="services.data.intro">Practical data support to turn scattered information into organized records, useful findings, and clear reporting.</p>
+                </div>
+
+                <div class="service-card-grid">
+                    <article class="service-card">
+                        <div class="service-card-visual service-photo-strip service-photo-strip--data service-photo-strip--first" aria-hidden="true"></div>
+                        <div class="service-card-body">
+                            <div class="service-card-heading">
+                                <span class="service-card-number">01</span>
+                                <h3 data-i18n="services.data.processing.title">Data Processing &amp; Management</h3>
+                            </div>
+                            <p data-i18n="services.data.processing.description">Organize spreadsheets and raw datasets into consistent, structured files that are easier to maintain and work with.</p>
+                            <ul class="service-card-list">
+                                <li data-i18n="services.data.processing.point1">Data organization, cleaning, and structuring</li>
+                                <li data-i18n="services.data.processing.point2">Spreadsheet data processing</li>
+                                <li data-i18n="services.data.processing.point3">Data validation and preparation</li>
+                            </ul>
+                            <div class="service-card-tags" aria-label="Technologies and focus" data-i18n-aria="services.technologies">
+                                <span>Excel / CSV</span><span data-i18n="services.tag.cleaning">Data cleaning</span><span data-i18n="services.tag.validation">Validation</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card-visual service-photo-strip service-photo-strip--data service-photo-strip--middle" aria-hidden="true"></div>
+                        <div class="service-card-body">
+                            <div class="service-card-heading">
+                                <span class="service-card-number">02</span>
+                                <h3 data-i18n="services.data.analysis.title">Data Analysis &amp; Reporting</h3>
+                            </div>
+                            <p data-i18n="services.data.analysis.description">Explore data with practical comparisons and summaries, then present useful patterns and findings in clear reports.</p>
+                            <ul class="service-card-list">
+                                <li data-i18n="services.data.analysis.point1">Basic exploratory data analysis</li>
+                                <li data-i18n="services.data.analysis.point2">Data comparisons and summary reports</li>
+                                <li data-i18n="services.data.analysis.point3">Identify patterns and present findings</li>
+                            </ul>
+                            <div class="service-card-tags" aria-label="Technologies and focus" data-i18n-aria="services.technologies">
+                                <span data-i18n="services.tag.exploratory">Exploratory analysis</span><span data-i18n="services.tag.reporting">Reporting</span><span data-i18n="services.tag.comparison">Data comparison</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card-visual service-photo-strip service-photo-strip--data service-photo-strip--last" aria-hidden="true"></div>
+                        <div class="service-card-body">
+                            <div class="service-card-heading">
+                                <span class="service-card-number">03</span>
+                                <h3 data-i18n="services.data.visualization.title">Data Visualization &amp; Dashboard</h3>
+                            </div>
+                            <p data-i18n="services.data.visualization.description">Turn operational and business data into clear charts and dashboards for tracking activity and reviewing key indicators.</p>
+                            <ul class="service-card-list">
+                                <li data-i18n="services.data.visualization.point1">Interactive charts and data visualization</li>
+                                <li data-i18n="services.data.visualization.point2">Dashboard development</li>
+                                <li data-i18n="services.data.visualization.point3">Operational and business reporting dashboards</li>
+                            </ul>
+                            <div class="service-card-tags" aria-label="Technologies and focus" data-i18n-aria="services.technologies">
+                                <span data-i18n="services.tag.charts">Charts</span><span data-i18n="services.tag.dashboards">Dashboards</span><span data-i18n="services.tag.storytelling">Data storytelling</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-pricing" aria-labelledby="services-pricing-title">
+            <div class="container">
+                <div class="services-pricing-panel">
+                    <div class="services-pricing-copy">
+                        <p class="services-eyebrow" data-i18n="services.pricing.eyebrow">BUILT AROUND YOUR NEEDS</p>
+                        <h2 id="services-pricing-title" data-i18n="services.pricing.title">Flexible Pricing</h2>
+                        <p data-i18n="services.pricing.description">Every project is different. Pricing is tailored to your specific requirements, project complexity, features, and timeline.</p>
+                        <p data-i18n="services.pricing.detail">Whether you need a simple website, a custom web application, or a data analytics solution, let's discuss your needs and find the right approach.</p>
+                    </div>
+                    <a href="contact.html" class="services-button services-button--primary">
+                        <span data-i18n="services.pricing.cta">Request a Project Quote</span>
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-process" aria-labelledby="services-process-title">
+            <div class="container">
+                <div class="services-section-heading services-process-heading">
+                    <div>
+                        <p class="services-eyebrow" data-i18n="services.process.eyebrow">A CLEAR PATH FROM IDEA TO DELIVERY</p>
+                        <h2 id="services-process-title" data-i18n="services.process.title">Working Process</h2>
+                    </div>
+                    <p data-i18n="services.process.intro">A straightforward process keeps the work focused, collaborative, and aligned with your goals.</p>
+                </div>
+
+                <ol class="services-process-list">
+                    <li class="services-process-step">
+                        <span class="services-process-number">01</span>
+                        <div>
+                            <h3 data-i18n="services.process.discovery.title">Discovery</h3>
+                            <p data-i18n="services.process.discovery.description">Understanding your goals and project requirements.</p>
+                        </div>
+                    </li>
+                    <li class="services-process-step">
+                        <span class="services-process-number">02</span>
+                        <div>
+                            <h3 data-i18n="services.process.planning.title">Planning</h3>
+                            <p data-i18n="services.process.planning.description">Defining the scope, features, and project direction.</p>
+                        </div>
+                    </li>
+                    <li class="services-process-step">
+                        <span class="services-process-number">03</span>
+                        <div>
+                            <h3 data-i18n="services.process.development.title">Development</h3>
+                            <p data-i18n="services.process.development.description">Building and implementing the agreed solution.</p>
+                        </div>
+                    </li>
+                    <li class="services-process-step">
+                        <span class="services-process-number">04</span>
+                        <div>
+                            <h3 data-i18n="services.process.delivery.title">Delivery</h3>
+                            <p data-i18n="services.process.delivery.description">Reviewing the result and delivering the completed project.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="services-cta" aria-labelledby="services-cta-title">
+            <div class="container">
+                <div class="services-cta-panel">
+                    <div>
+                        <p class="services-eyebrow" data-i18n="services.cta.eyebrow">LET'S BUILD SOMETHING USEFUL</p>
+                        <h2 id="services-cta-title" data-i18n="services.cta.title">Have a Project in Mind?</h2>
+                        <p data-i18n="services.cta.description">Let's discuss your ideas and turn them into practical digital solutions.</p>
+                    </div>
+                    <a href="contact.html" class="services-button services-button--secondary">
+                        <span data-i18n="services.cta.button">Let's Work Together</span>
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p data-i18n="common.copyright">© 2026 Aaron Brian. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

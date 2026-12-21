@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contact Aaron Brian for web development, data analytics projects, and professional opportunities." data-i18n-content="meta.contact">
+    <title>Contact | Aaron Brian</title>
+
+    <link rel="stylesheet" href="../css/main.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="../js/language.js" defer></script>
+    <script src="../js/contact.js" defer></script>
+    <script src="../js/motion.js" defer></script>
+</head>
+
+<body class="dark-page contact-page" data-title-key="page.contact">
+    <header class="header">
+        <div class="container">
+            <a href="../index.html" class="logo">
+                aaronb.dev <span>| Portofolio</span>
+            </a>
+
+            <nav class="navigation" aria-label="Primary navigation" data-i18n-aria="contact.navigation">
+                <a href="../index.html" data-i18n="nav.home">Home</a>
+                <a href="about.html" data-i18n="nav.about">About</a>
+                <a href="experience.html" data-i18n="nav.experience">Experience</a>
+                <a href="projects.html" data-i18n="nav.projects">Projects</a>
+                <a href="services.html" data-i18n="nav.services">Services</a>
+                <a href="contact.html" class="active" aria-current="page" data-i18n="nav.contact">Contact</a>
+            </nav>
+
+            <div class="language-switch" role="group" aria-label="Choose language" data-i18n-aria="language.switcher">
+                <button type="button" class="is-active" data-language="en" aria-pressed="true" data-i18n-aria="language.english">EN</button>
+                <button type="button" data-language="id" aria-pressed="false" data-i18n-aria="language.indonesian">ID</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="contact-main">
+        <section class="contact-hero" aria-labelledby="contact-hero-title">
+            <div class="container contact-hero-layout">
+                <div class="contact-hero-copy">
+                    <p class="contact-eyebrow" data-i18n="contact.hero.eyebrow">GET IN TOUCH</p>
+                    <h1 id="contact-hero-title">
+                        <span data-i18n="contact.hero.titlePrefix">Let's Build Something</span>
+                        <span class="contact-heading-highlight" data-i18n="contact.hero.titleHighlight">Great Together.</span>
+                    </h1>
+                    <p class="contact-hero-description" data-i18n="contact.hero.description">Have a project in mind, need a website, or looking for data-driven solutions? I'd love to hear about your ideas and discuss how I can help.</p>
+                </div>
+
+                <div class="contact-hero-visual" aria-hidden="true">
+                    <div class="contact-visual-glow"></div>
+                    <svg viewBox="0 0 480 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M67 98H156L199 141H283L365 71" stroke="url(#contact-connector)" stroke-width="2"/>
+                        <path d="M83 253H162L209 207H309L380 264" stroke="#31517B" stroke-width="2" stroke-dasharray="5 8"/>
+                        <circle cx="67" cy="98" r="6" fill="#75AAFF"/>
+                        <circle cx="199" cy="141" r="6" fill="#75AAFF"/>
+                        <circle cx="365" cy="71" r="6" fill="#75AAFF"/>
+                        <circle cx="83" cy="253" r="6" fill="#43D4CF"/>
+                        <circle cx="209" cy="207" r="6" fill="#43D4CF"/>
+                        <circle cx="380" cy="264" r="6" fill="#43D4CF"/>
+                        <rect x="139" y="82" width="202" height="168" rx="19" fill="#111B2E" stroke="#3B587E"/>
+                        <rect x="158" y="102" width="164" height="87" rx="12" fill="#162A45"/>
+                        <path d="M176 124H304L241 165L176 124Z" fill="#23436B" stroke="#75AAFF" stroke-width="2" stroke-linejoin="round"/>
+                        <path d="M176 169L220 139M304 169L263 139" stroke="#75AAFF" stroke-width="2" stroke-linecap="round"/>
+                        <rect x="158" y="202" width="74" height="8" rx="4" fill="#75AAFF" opacity=".8"/>
+                        <rect x="158" y="219" width="119" height="5" rx="2.5" fill="#526B88"/>
+                        <rect x="284" y="199" width="38" height="31" rx="8" fill="#193B5A" stroke="#3478A0"/>
+                        <path d="M294 215L300 221L312 207" stroke="#43D4CF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <defs>
+                            <linearGradient id="contact-connector" x1="67" y1="98" x2="365" y2="71" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#43D4CF"/>
+                                <stop offset="1" stop-color="#75AAFF"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span class="contact-visual-caption" data-i18n="contact.hero.visualLabel">IDEAS · COLLABORATION · IMPACT</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-options" aria-labelledby="contact-options-title">
+            <div class="container">
+                <div class="contact-section-heading">
+                    <div>
+                        <p class="contact-eyebrow" data-i18n="contact.options.eyebrow">CHOOSE HOW TO CONNECT</p>
+                        <h2 id="contact-options-title" data-i18n="contact.options.title">Contact Information</h2>
+                    </div>
+                    <p data-i18n="contact.options.intro">Reach out through your preferred channel for a project, opportunity, or collaboration.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <article class="contact-info-card">
+                        <div class="contact-card-topline">
+                            <span class="contact-card-number">01</span>
+                            <span class="contact-icon contact-icon--email" aria-hidden="true">
+                                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="7" y="11" width="34" height="26" rx="5" stroke="currentColor" stroke-width="2.3"/>
+                                    <path d="M9 15L24 27L39 15" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </span>
+                        </div>
+                        <h3 data-i18n="contact.email.title">Email</h3>
+                        <a class="contact-card-value" href="mailto:aarvnbrian04@gmail.com">aarvnbrian04@gmail.com</a>
+                        <p data-i18n="contact.email.description">For project inquiries, professional opportunities, and general communication.</p>
+                        <a class="contact-card-action" href="mailto:aarvnbrian04@gmail.com">
+                            <span data-i18n="contact.email.button">Send an Email</span><span aria-hidden="true">↗</span>
+                        </a>
+                    </article>
+
+                    <article class="contact-info-card">
+                        <div class="contact-card-topline">
+                            <span class="contact-card-number">02</span>
+                            <span class="contact-icon contact-icon--whatsapp" aria-hidden="true">
+                                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M24 7C14.6 7 7 14.4 7 23.6C7 26.8 7.9 29.8 9.5 32.3L7.5 40L15.5 38C18 39.4 20.9 40.2 24 40.2C33.4 40.2 41 32.8 41 23.6C41 14.4 33.4 7 24 7Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                                    <path d="M18.1 16.4C17.6 16.4 17.1 16.7 16.8 17.2C16.2 18.1 15.8 19.1 15.8 20.1C15.8 21.3 16.3 22.7 17.2 24.1C18.8 26.8 21.5 29.5 24.2 30.9C26.1 31.9 28.5 32.7 30.2 32.2C31.3 31.9 32.5 30.9 32.9 29.9C33.1 29.4 33.1 28.9 32.9 28.7L29.3 27C29 26.9 28.8 26.9 28.5 27.2L26.9 29.2C26.7 29.4 26.4 29.5 26.1 29.4C24.7 28.9 23.2 27.9 21.9 26.7C20.8 25.7 19.9 24.5 19.4 23.4C19.2 23.1 19.3 22.8 19.5 22.6L20.7 21.2C20.9 21 21 20.7 20.9 20.4L19.3 16.8C19.1 16.5 18.7 16.4 18.1 16.4Z" fill="currentColor"/>
+                                </svg>
+                            </span>
+                        </div>
+                        <h3 data-i18n="contact.whatsapp.title">WhatsApp</h3>
+                        <a class="contact-card-value" href="https://wa.me/6282153218942" target="_blank" rel="noopener noreferrer">+62 821-5321-8942</a>
+                        <p data-i18n="contact.whatsapp.description">For quick inquiries and direct project discussions, feel free to reach me on WhatsApp.</p>
+                        <a class="contact-card-action" href="https://wa.me/6282153218942" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="contact.whatsapp.button">Chat on WhatsApp</span><span aria-hidden="true">↗</span>
+                        </a>
+                    </article>
+
+                    <article class="contact-info-card">
+                        <div class="contact-card-topline">
+                            <span class="contact-card-number">03</span>
+                            <span class="contact-icon contact-icon--github" aria-hidden="true">
+                                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M24 7C14.6 7 7 14.7 7 24.2C7 31.8 11.9 38.2 18.7 40.5C19.6 40.7 19.9 40.2 19.9 39.7V36.7C15.1 37.8 14.1 34.6 14.1 34.6C13.3 32.6 12.2 32.1 12.2 32.1C10.7 31.1 12.3 31.1 12.3 31.1C14 31.2 14.9 32.9 14.9 32.9C16.4 35.5 18.8 34.7 20 34.2C20.1 33.1 20.6 32.4 21.1 32C17.3 31.6 13.3 30 13.3 23.3C13.3 21.4 14 19.9 15 18.7C14.8 18.2 14.2 16.5 15.2 14.1C15.2 14.1 16.6 13.6 19.9 15.9C21.2 15.5 22.6 15.3 24 15.3C25.4 15.3 26.8 15.5 28.1 15.9C31.4 13.6 32.8 14.1 32.8 14.1C33.8 16.5 33.2 18.2 33 18.7C34 19.9 34.7 21.4 34.7 23.3C34.7 30 30.7 31.6 26.9 32C27.5 32.5 28 33.4 28 34.8V39.7C28 40.2 28.3 40.7 29.2 40.5C36 38.2 40.9 31.8 40.9 24.2C41 14.7 33.4 7 24 7Z" fill="currentColor"/>
+                                    <path d="M19 38.6C16.8 39.3 14.6 39.2 12.7 38.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                                </svg>
+                            </span>
+                        </div>
+                        <h3 data-i18n="contact.github.title">GitHub</h3>
+                        <a class="contact-card-value" href="https://github.com/brvxn" target="_blank" rel="noopener noreferrer">github.com/brvxn</a>
+                        <p data-i18n="contact.github.description">Explore my repositories, development projects, and technical work.</p>
+                        <a class="contact-card-action" href="https://github.com/brvxn" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="contact.github.button">View GitHub</span><span aria-hidden="true">↗</span>
+                        </a>
+                    </article>
+
+                    <article class="contact-info-card">
+                        <div class="contact-card-topline">
+                            <span class="contact-card-number">04</span>
+                            <span class="contact-icon contact-icon--location" aria-hidden="true">
+                                <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M38 20.2C38 30.2 24 41 24 41C24 41 10 30.2 10 20.2C10 12.5 16.3 6.5 24 6.5C31.7 6.5 38 12.5 38 20.2Z" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/>
+                                    <circle cx="24" cy="20" r="5" stroke="currentColor" stroke-width="2.3"/>
+                                </svg>
+                            </span>
+                        </div>
+                        <h3 data-i18n="contact.location.title">Location</h3>
+                        <span class="contact-card-value">Makassar, Indonesia</span>
+                        <p data-i18n="contact.location.description">Based in Makassar, Indonesia, and open to remote opportunities.</p>
+                        <a class="contact-card-action" href="https://maps.google.com/?q=Makassar%2C%20Indonesia" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="contact.location.button">View on Map</span><span aria-hidden="true">↗</span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-workspace" aria-labelledby="contact-form-title">
+            <div class="container contact-workspace-grid">
+                <div class="contact-form-panel">
+                    <p class="contact-eyebrow" data-i18n="contact.form.eyebrow">TELL ME ABOUT YOUR PROJECT</p>
+                    <h2 id="contact-form-title" data-i18n="contact.form.title">Start a Conversation</h2>
+                    <p class="contact-form-intro" data-i18n="contact.form.intro">Share a few details and your email application will prepare a message for you to review.</p>
+
+                    <form class="contact-form" id="contact-form" action="mailto:aarvnbrian04@gmail.com" method="post" enctype="text/plain">
+                        <div class="contact-form-fields">
+                            <div class="contact-field">
+                                <label for="contact-name" data-i18n="contact.form.name.label">Full Name</label>
+                                <input id="contact-name" name="name" type="text" autocomplete="name" minlength="2" maxlength="100" required data-i18n-placeholder="contact.form.name.placeholder" placeholder="Your name">
+                            </div>
+                            <div class="contact-field">
+                                <label for="contact-email" data-i18n="contact.form.email.label">Email Address</label>
+                                <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required data-i18n-placeholder="contact.form.email.placeholder" placeholder="you@example.com">
+                            </div>
+                            <div class="contact-field contact-field--full">
+                                <label for="contact-project-type" data-i18n="contact.form.projectType.label">Project Type</label>
+                                <select id="contact-project-type" name="projectType" required>
+                                    <option value="" selected disabled data-i18n="contact.form.projectType.placeholder">Select a project type</option>
+                                    <option value="Website Development" data-i18n="contact.form.projectType.website">Website Development</option>
+                                    <option value="Custom Web Application" data-i18n="contact.form.projectType.application">Custom Web Application</option>
+                                    <option value="Portfolio Website" data-i18n="contact.form.projectType.portfolio">Portfolio Website</option>
+                                    <option value="Data Processing" data-i18n="contact.form.projectType.processing">Data Processing</option>
+                                    <option value="Data Analysis" data-i18n="contact.form.projectType.analysis">Data Analysis</option>
+                                    <option value="Dashboard &amp; Data Visualization" data-i18n="contact.form.projectType.dashboard">Dashboard &amp; Data Visualization</option>
+                                    <option value="Other" data-i18n="contact.form.projectType.other">Other</option>
+                                </select>
+                            </div>
+                            <div class="contact-field contact-field--full">
+                                <label for="contact-details" data-i18n="contact.form.details.label">Project Details</label>
+                                <textarea id="contact-details" name="projectDetails" rows="5" minlength="10" maxlength="4000" required data-i18n-placeholder="contact.form.details.placeholder" placeholder="Tell me about your project, goals, requirements, and expectations..."></textarea>
+                            </div>
+                        </div>
+
+                        <button class="contact-submit" type="submit">
+                            <span data-i18n="contact.form.submit">Send Message</span>
+                            <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 10H16M16 10L10.5 4.5M16 10L10.5 15.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <p class="contact-form-feedback" id="contact-form-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+                        <p class="contact-form-note" data-i18n="contact.form.mailtoNote">This form opens a pre-filled draft in an email application configured on your device. Review it and send it there; this website does not send or store your message.</p>
+                    </form>
+                </div>
+
+                <aside class="contact-sidebar">
+                    <section class="contact-availability" aria-labelledby="contact-availability-title">
+                        <div class="contact-availability-top">
+                            <span class="contact-availability-indicator" aria-hidden="true"></span>
+                            <span class="contact-availability-badge" data-i18n="contact.availability.badge">CURRENTLY OPEN TO OPPORTUNITIES</span>
+                        </div>
+                        <h2 id="contact-availability-title" data-i18n="contact.availability.title">Available for What's Next</h2>
+                        <p data-i18n="contact.availability.description">I'm open to freelance projects, collaborations, and professional opportunities.</p>
+                    </section>
+
+                    <div class="contact-sidebar-note">
+                        <span class="contact-sidebar-note-icon" aria-hidden="true">
+                            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 10.5L16 19L27 10.5M7 7H25C26.1 7 27 7.9 27 9V23C27 24.1 26.1 25 25 25H7C5.9 25 5 24.1 5 23V9C5 7.9 5.9 7 7 7Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                        <div>
+                            <h3 data-i18n="contact.sidebar.title">Prefer a direct email?</h3>
+                            <p data-i18n="contact.sidebar.description">Write to me directly and include any context that will help me understand your request.</p>
+                            <a href="mailto:aarvnbrian04@gmail.com">aarvnbrian04@gmail.com</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="contact-cta" aria-labelledby="contact-cta-title">
+            <div class="container">
+                <div class="contact-cta-panel">
+                    <div>
+                        <p class="contact-eyebrow" data-i18n="contact.cta.eyebrow">A GOOD PLACE TO START</p>
+                        <h2 id="contact-cta-title">
+                            <span data-i18n="contact.cta.titlePrefix">Have an Idea?</span>
+                            <span class="contact-heading-highlight" data-i18n="contact.cta.titleHighlight">Let's Talk.</span>
+                        </h2>
+                        <p data-i18n="contact.cta.description">Every great project starts with a conversation. Tell me what you're planning, and let's explore the possibilities.</p>
+                    </div>
+                    <a class="contact-cta-button" href="#contact-form">
+                        <span data-i18n="contact.cta.button">Get in Touch</span>
+                        <span aria-hidden="true">↓</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer contact-footer">
+        <div class="container">
+            <div class="contact-footer-main">
+                <a href="../index.html" class="contact-footer-brand">aaronb.dev</a>
+                <nav class="contact-footer-navigation" aria-label="Footer navigation" data-i18n-aria="contact.footer.navigation">
+                    <a href="../index.html" data-i18n="nav.home">Home</a>
+                    <a href="about.html" data-i18n="nav.about">About</a>
+                    <a href="experience.html" data-i18n="nav.experience">Experience</a>
+                    <a href="projects.html" data-i18n="nav.projects">Projects</a>
+                    <a href="services.html" data-i18n="nav.services">Services</a>
+                    <a href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a>
+                    <a href="https://github.com/brvxn" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </nav>
+            </div>
+            <p class="contact-footer-copyright" data-i18n="common.copyright">© 2026 Aaron Brian. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
