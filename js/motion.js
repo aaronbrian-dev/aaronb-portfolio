@@ -93,7 +93,6 @@
         ".services-process-step",
         ".experience-card",
         ".academic-card",
-        ".certificate-card",
         ".contact-info-card",
         ".about-subsection",
         ".contact-form-panel",
