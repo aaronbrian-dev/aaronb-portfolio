@@ -2411,6 +2411,10 @@ body.page-transition-leaving main {
         grid-column: 1;
     }
 
+    .internship-photo {
+        justify-self: center;
+    }
+
     .academic-grid,
     .service-card-grid {
         grid-template-columns: minmax(0, 1fr);
