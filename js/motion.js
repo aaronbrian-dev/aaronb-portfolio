@@ -23,6 +23,7 @@
 
         const starField = document.createElement("div");
         starField.className = "ambient-star-field";
+        ambientLayer.appendChild(starField);
 
         const starSizes = [1, 1.2, 1.5, 1.8, 2.4, 1.1, 1.6, 2.8];
         const starCount = 32;
@@ -77,7 +78,37 @@
             starField.appendChild(star);
         }
 
-        ambientLayer.appendChild(starField);
+        const jellyfishConfigs = [
+            { top: "19vh", width: "54px", duration: "92s", delay: "-31s" },
+            { top: "57vh", width: "44px", duration: "108s", delay: "-72s", reverse: true },
+            { top: "82vh", width: "38px", duration: "116s", delay: "-49s" }
+        ];
+
+        jellyfishConfigs.forEach((config) => {
+            const jellyfish = createAmbientElement("ambient-jellyfish");
+            const bell = createAmbientElement("ambient-jellyfish-bell");
+            const tentacles = createAmbientElement("ambient-jellyfish-tentacles");
+
+            if (config.reverse) {
+                jellyfish.classList.add("ambient-jellyfish--reverse");
+            }
+
+            jellyfish.style.setProperty("--jellyfish-top", config.top);
+            jellyfish.style.setProperty("--jellyfish-width", config.width);
+            jellyfish.style.setProperty("--jellyfish-duration", config.duration);
+            jellyfish.style.setProperty("--jellyfish-delay", config.delay);
+
+            for (let index = 0; index < 4; index += 1) {
+                const tendril = createAmbientElement("ambient-jellyfish-tendril");
+                tendril.style.setProperty("--tendril-height", `${24 + index * 6}px`);
+                tendril.style.setProperty("--tendril-delay", `${index * -0.55}s`);
+                tentacles.appendChild(tendril);
+            }
+
+            jellyfish.append(bell, tentacles);
+            ambientLayer.appendChild(jellyfish);
+        });
+
         body.insertBefore(ambientLayer, body.firstChild);
     }
 

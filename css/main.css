@@ -569,7 +569,7 @@ p {
 .about-content {
     border: 1px solid var(--line);
     border-radius: 18px;
-    background: linear-gradient(145deg, rgba(18, 33, 54, 0.94), rgba(10, 21, 37, 0.88));
+    background: linear-gradient(145deg, rgba(18, 33, 54, 0.42), rgba(10, 21, 37, 0.36));
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.14);
 }
 
@@ -763,7 +763,7 @@ p {
     position: relative;
     border: 1px solid var(--line);
     border-radius: 17px;
-    background: linear-gradient(145deg, rgba(17, 31, 51, 0.92), rgba(10, 20, 35, 0.92));
+    background: linear-gradient(145deg, rgba(17, 31, 51, 0.42), rgba(10, 20, 35, 0.36));
     box-shadow: 0 18px 50px rgba(0, 0, 0, 0.12);
 }
 
@@ -1012,7 +1012,7 @@ p {
     display: grid;
     grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.2fr);
     overflow: hidden;
-    background: #0c1829;
+    background: rgba(12, 24, 41, 0.42);
 }
 
 .project-gallery {
@@ -1025,7 +1025,7 @@ p {
     height: clamp(250px, 24vw, 310px);
     min-height: 0;
     padding: 12px;
-    background: #0a1422;
+    background: rgba(10, 20, 34, 0.22);
 }
 
 .project-gallery a {
@@ -1036,7 +1036,7 @@ p {
     overflow: hidden;
     border: 1px solid rgba(141, 174, 218, 0.17);
     border-radius: 9px;
-    background: #0a1422;
+    background: rgba(10, 20, 34, 0.22);
 }
 
 .project-gallery > .project-gallery-main {
@@ -1155,7 +1155,7 @@ p {
     padding: 22px 25px;
     border: 1px solid var(--line);
     border-radius: 14px;
-    background: rgba(14, 27, 45, 0.72);
+    background: rgba(14, 27, 45, 0.4);
 }
 
 .projects-more p {
@@ -1418,7 +1418,7 @@ p {
     border-radius: 18px;
     background:
         radial-gradient(ellipse at 88% 0%, rgba(48, 113, 185, 0.16), transparent 45%),
-        linear-gradient(130deg, rgba(16, 31, 52, 0.97), rgba(10, 22, 39, 0.96));
+        linear-gradient(130deg, rgba(16, 31, 52, 0.46), rgba(10, 22, 39, 0.4));
 }
 
 .services-pricing-copy {
@@ -1458,7 +1458,7 @@ p {
     padding: 20px 17px;
     border: 1px solid var(--line);
     border-radius: 13px;
-    background: rgba(15, 28, 47, 0.72);
+    background: rgba(15, 28, 47, 0.4);
 }
 
 .services-process-number {
@@ -1708,7 +1708,7 @@ p {
     padding: 22px;
     background:
         radial-gradient(ellipse at 100% 0%, rgba(38, 142, 142, 0.13), transparent 55%),
-        linear-gradient(145deg, rgba(16, 34, 52, 0.95), rgba(9, 21, 36, 0.95));
+        linear-gradient(145deg, rgba(16, 34, 52, 0.44), rgba(9, 21, 36, 0.38));
 }
 
 .contact-availability-top {
@@ -1791,7 +1791,7 @@ p {
 .contact-cta-panel {
     background:
         radial-gradient(ellipse at 0% 100%, rgba(28, 127, 154, 0.12), transparent 45%),
-        linear-gradient(130deg, rgba(16, 31, 52, 0.97), rgba(10, 22, 39, 0.96));
+        linear-gradient(130deg, rgba(16, 31, 52, 0.46), rgba(10, 22, 39, 0.4));
 }
 
 .contact-cta-panel > div {
@@ -1924,6 +1924,66 @@ p {
     animation-delay: var(--star-twinkle-delay, 0s);
 }
 
+.ambient-jellyfish {
+    position: absolute;
+    top: var(--jellyfish-top, 50vh);
+    left: 0;
+    width: var(--jellyfish-width, 48px);
+    height: 74px;
+    opacity: 0.36;
+    pointer-events: none;
+    animation: jellyfish-swim var(--jellyfish-duration, 90s) ease-in-out infinite;
+    animation-delay: var(--jellyfish-delay, 0s);
+    mix-blend-mode: screen;
+}
+
+.ambient-jellyfish--reverse {
+    left: 100%;
+    animation-name: jellyfish-swim-reverse;
+}
+
+.ambient-jellyfish-bell {
+    position: absolute;
+    top: 0;
+    left: 12%;
+    width: 76%;
+    height: 31px;
+    border: 1px solid rgba(164, 244, 255, 0.48);
+    border-radius: 58% 58% 43% 43% / 78% 78% 35% 35%;
+    background:
+        radial-gradient(ellipse at 50% 20%, rgba(226, 255, 255, 0.62), transparent 48%),
+        linear-gradient(180deg, rgba(113, 231, 242, 0.3), rgba(71, 155, 221, 0.08));
+    box-shadow: 0 0 19px 3px rgba(87, 211, 240, 0.16);
+    transform-origin: center bottom;
+    animation:
+        jellyfish-pulse 3.8s ease-in-out infinite,
+        jellyfish-light-cycle 8s ease-in-out infinite,
+        jellyfish-bell-glow 8s ease-in-out infinite;
+}
+
+.ambient-jellyfish-tentacles {
+    position: absolute;
+    top: 27px;
+    left: 18%;
+    display: flex;
+    width: 64%;
+    justify-content: center;
+    gap: 5px;
+}
+
+.ambient-jellyfish-tendril {
+    display: block;
+    width: 1px;
+    height: var(--tendril-height, 30px);
+    border-radius: 0 0 50% 50%;
+    background: linear-gradient(rgba(144, 234, 255, 0.58), rgba(92, 175, 237, 0));
+    transform-origin: top center;
+    animation:
+        jellyfish-tendril-sway 3.2s ease-in-out infinite,
+        jellyfish-light-cycle 8s ease-in-out infinite;
+    animation-delay: var(--tendril-delay, 0s);
+}
+
 @keyframes oceanGlowDrift {
     0% {
         opacity: 0.72;
@@ -1955,6 +2015,120 @@ p {
     100% {
         opacity: 0.96;
         transform: translate3d(0, 3%, 0) scale(1.08);
+    }
+}
+
+@keyframes jellyfish-swim {
+    0% {
+        transform: translate3d(-12vw, 0, 0) rotate(-8deg);
+    }
+
+    25% {
+        transform: translate3d(20vw, -2.5vh, 0) rotate(5deg);
+    }
+
+    50% {
+        transform: translate3d(53vw, 1.5vh, 0) rotate(-3deg);
+    }
+
+    75% {
+        transform: translate3d(84vw, -2vh, 0) rotate(6deg);
+    }
+
+    100% {
+        transform: translate3d(112vw, 0, 0) rotate(-8deg);
+    }
+}
+
+@keyframes jellyfish-swim-reverse {
+    0% {
+        transform: translate3d(12vw, 0, 0) rotate(8deg);
+    }
+
+    25% {
+        transform: translate3d(-20vw, 2vh, 0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translate3d(-53vw, -1.5vh, 0) rotate(3deg);
+    }
+
+    75% {
+        transform: translate3d(-84vw, 2.5vh, 0) rotate(-6deg);
+    }
+
+    100% {
+        transform: translate3d(-112vw, 0, 0) rotate(8deg);
+    }
+}
+
+@keyframes jellyfish-pulse {
+    0%,
+    100% {
+        transform: scaleX(0.94) scaleY(0.96);
+    }
+
+    50% {
+        transform: scaleX(1.04) scaleY(1.06);
+    }
+}
+
+@keyframes jellyfish-tendril-sway {
+    0%,
+    100% {
+        transform: rotate(-8deg) scaleY(0.94);
+    }
+
+    50% {
+        transform: rotate(9deg) scaleY(1.04);
+    }
+}
+
+@keyframes jellyfish-light-cycle {
+    0%,
+    12%,
+    100% {
+        opacity: 0.28;
+        filter: brightness(0.75);
+    }
+
+    25%,
+    48% {
+        opacity: 1;
+        filter: brightness(1.45);
+    }
+
+    62% {
+        opacity: 0.72;
+        filter: brightness(1.1);
+    }
+
+    76%,
+    88% {
+        opacity: 0.3;
+        filter: brightness(0.78);
+    }
+}
+
+@keyframes jellyfish-bell-glow {
+    0%,
+    12%,
+    100% {
+        box-shadow: 0 0 8px 1px rgba(87, 211, 240, 0.07);
+    }
+
+    25%,
+    48% {
+        box-shadow: 0 0 28px 8px rgba(87, 211, 240, 0.4);
+    }
+
+    62% {
+        box-shadow: 0 0 16px 4px rgba(87, 211, 240, 0.2);
+    }
+
+    76%,
+    88% {
+        box-shadow: 0 0 8px 1px rgba(87, 211, 240, 0.07);
     }
 }
 
@@ -2534,6 +2708,10 @@ body.page-transition-leaving main {
         display: none;
     }
 
+    .ambient-jellyfish {
+        opacity: 0.3;
+    }
+
     .ambient-star-field::before {
         opacity: 0.52;
         animation-duration: 54s;
@@ -2578,6 +2756,10 @@ body.page-transition-leaving main {
     .ambient-star {
         opacity: 1;
         animation: none !important;
+    }
+
+    .ambient-jellyfish {
+        display: none;
     }
 
     .ambient-star::before {
