@@ -150,25 +150,81 @@
 
 
                         <!-- Skills -->
-                        <div class="about-subsection">
+                        <section class="skill-showcase about-subsection" aria-labelledby="skill-showcase-title">
+                            <p class="section-label" data-i18n="about.skillsLabel">SKILL SHOWCASE</p>
+                            <h3 id="skill-showcase-title" class="skill-showcase-title" data-i18n="about.skillsHeading">Skills in Practice</h3>
+                            <p class="skill-showcase-intro" data-i18n="about.skillsIntro">Explore the tools and workflows I use to build useful web and data solutions.</p>
 
-                            <p class="section-label" data-i18n="about.skillsLabel">TECHNICAL SKILLS</p>
-
-                            <div class="skills-list">
-                                <span>HTML5</span>
-                                <span>CSS3</span>
-                                <span>JavaScript</span>
-                                <span>Firebase</span>
-                                <span>Cloud Firestore</span>
-                                <span data-i18n="about.skill.database">Database Design</span>
-                                <span data-i18n="about.skill.analysis">Data Analysis</span>
-                                <span data-i18n="about.skill.visualization">Data Visualization</span>
-                                <span data-i18n="about.skill.dashboard">Dashboard Development</span>
-                                <span data-i18n="about.skill.responsive">Responsive Design</span>
-                                <span>Git & GitHub</span>
+                            <div class="skill-tabs" role="tablist" aria-label="Skill categories" data-i18n-aria="about.skillsTablist">
+                                <button id="skill-tab-frontend" class="skill-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="skill-panel-frontend" tabindex="0" data-skill-tab="frontend" data-i18n="about.skills.frontend">Frontend</button>
+                                <button id="skill-tab-database" class="skill-tab" type="button" role="tab" aria-selected="false" aria-controls="skill-panel-database" tabindex="-1" data-skill-tab="database" data-i18n="about.skills.database">Database</button>
+                                <button id="skill-tab-backend" class="skill-tab" type="button" role="tab" aria-selected="false" aria-controls="skill-panel-backend" tabindex="-1" data-skill-tab="backend" data-i18n="about.skills.backend">Backend &amp; Database Services</button>
+                                <button id="skill-tab-data" class="skill-tab" type="button" role="tab" aria-selected="false" aria-controls="skill-panel-data" tabindex="-1" data-skill-tab="data" data-i18n="about.skills.data">Data Analysis &amp; Visualization</button>
                             </div>
 
-                        </div>
+                            <div class="skill-panels">
+                                <div id="skill-panel-frontend" class="skill-panel is-active" role="tabpanel" aria-labelledby="skill-tab-frontend" data-skill-panel="frontend">
+                                    <div class="skill-panel-heading">
+                                        <span class="skill-category-icon skill-category-icon--frontend" aria-hidden="true">&lt;/&gt;</span>
+                                        <div>
+                                            <h4 data-i18n="about.skills.frontend">Frontend Development</h4>
+                                            <p data-i18n="about.skills.frontendDescription">Building responsive interfaces and interactive experiences for the web.</p>
+                                        </div>
+                                    </div>
+                                    <div class="skill-items">
+                                        <span class="skill-item"><span class="skill-mark skill-mark--html" aria-hidden="true">5</span>HTML5</span>
+                                        <span class="skill-item"><span class="skill-mark skill-mark--css" aria-hidden="true">3</span>CSS3</span>
+                                        <span class="skill-item"><span class="skill-mark skill-mark--js" aria-hidden="true">JS</span>JavaScript</span>
+                                    </div>
+                                </div>
+
+                                <div id="skill-panel-database" class="skill-panel" role="tabpanel" aria-labelledby="skill-tab-database" data-skill-panel="database" hidden>
+                                    <div class="skill-panel-heading">
+                                        <span class="skill-category-icon skill-category-icon--database" aria-hidden="true">DB</span>
+                                        <div>
+                                            <h4 data-i18n="about.skills.database">Database Management</h4>
+                                            <p data-i18n="about.skills.databaseDescription">Structuring data and managing reliable storage and retrieval workflows.</p>
+                                        </div>
+                                    </div>
+                                    <div class="skill-items">
+                                        <span class="skill-item"><span class="skill-mark skill-mark--mysql" aria-hidden="true">SQL</span>MySQL</span>
+                                        <span class="skill-item"><span class="skill-mark skill-mark--sql" aria-hidden="true">Q</span>SQL</span>
+                                        <span class="skill-item"><span class="skill-mark skill-mark--crud" aria-hidden="true">↻</span>CRUD Operations</span>
+                                        <span class="skill-item"><span class="skill-mark skill-mark--design" aria-hidden="true">▦</span><span data-i18n="about.skill.database">Database Design</span></span>
+                                    </div>
+                                </div>
+
+                                <div id="skill-panel-backend" class="skill-panel" role="tabpanel" aria-labelledby="skill-tab-backend" data-skill-panel="backend" hidden>
+                                    <div class="skill-panel-heading">
+                                        <span class="skill-category-icon skill-category-icon--backend" aria-hidden="true">☁</span>
+                                        <div>
+                                            <h4 data-i18n="about.skills.backend">Backend &amp; Database Services</h4>
+                                            <p data-i18n="about.skills.backendDescription">Using managed cloud services to connect applications with their data.</p>
+                                        </div>
+                                    </div>
+                                    <div class="skill-items">
+                                        <span class="skill-item"><span class="skill-mark skill-mark--firebase" aria-hidden="true">F</span>Firebase</span>
+                                        <span class="skill-item"><span class="skill-mark skill-mark--firestore" aria-hidden="true">▤</span>Cloud Firestore</span>
+                                    </div>
+                                </div>
+
+                                <div id="skill-panel-data" class="skill-panel" role="tabpanel" aria-labelledby="skill-tab-data" data-skill-panel="data" hidden>
+                                    <div class="skill-panel-heading">
+                                        <span class="skill-category-icon skill-category-icon--data" aria-hidden="true">↗</span>
+                                        <div>
+                                            <h4 data-i18n="about.skills.data">Data Analysis &amp; Visualization</h4>
+                                            <p data-i18n="about.skills.dataDescription">Turning operational data into clear visual summaries and useful reports.</p>
+                                        </div>
+                                    </div>
+                                    <div class="skill-items">
+                                        <span class="skill-item"><span class="skill-mark skill-mark--processing" aria-hidden="true">⟳</span><span data-i18n="about.skill.processing">Data Processing</span></span>
+                                        <span class="skill-item"><span class="skill-mark skill-mark--visualization" aria-hidden="true">⌁</span><span data-i18n="about.skill.visualization">Data Visualization</span></span>
+                                        <span class="skill-item"><span class="skill-mark skill-mark--dashboard" aria-hidden="true">▦</span><span data-i18n="about.skill.dashboard">Dashboard Development</span></span>
+                                        <span class="skill-item"><span class="skill-mark skill-mark--reporting" aria-hidden="true">▤</span><span data-i18n="about.skill.reporting">Data Reporting</span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
 
                     </div>
 

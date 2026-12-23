@@ -118,6 +118,96 @@
     document.addEventListener("visibilitychange", syncVisibility);
     syncVisibility();
 
+    const header = document.querySelector(".header");
+
+    if (header) {
+        let lastScrollY = window.scrollY;
+        let scrollUpdateScheduled = false;
+        let scrollDirection = 0;
+        let scrollDirectionDistance = 0;
+
+        header.classList.toggle("is-compact", lastScrollY > 48);
+
+        window.addEventListener("scroll", () => {
+            if (scrollUpdateScheduled) {
+                return;
+            }
+
+            scrollUpdateScheduled = true;
+            window.requestAnimationFrame(() => {
+                const currentScrollY = window.scrollY;
+                const scrollDelta = currentScrollY - lastScrollY;
+
+                if (currentScrollY <= 40) {
+                    header.classList.remove("is-compact");
+                    scrollDirectionDistance = 0;
+                } else if (scrollDelta !== 0) {
+                    const nextDirection = Math.sign(scrollDelta);
+
+                    if (nextDirection !== scrollDirection) {
+                        scrollDirection = nextDirection;
+                        scrollDirectionDistance = 0;
+                    }
+
+                    scrollDirectionDistance += Math.abs(scrollDelta);
+
+                    if (scrollDirectionDistance >= 6) {
+                        header.classList.toggle("is-compact", nextDirection > 0);
+                        scrollDirectionDistance = 0;
+                    }
+                }
+
+                lastScrollY = currentScrollY;
+                scrollUpdateScheduled = false;
+            });
+        }, { passive: true });
+    }
+
+    const skillTabs = Array.from(document.querySelectorAll("[data-skill-tab]"));
+    const skillPanels = Array.from(document.querySelectorAll("[data-skill-panel]"));
+    const activateSkillTab = (selectedTab, shouldFocus = false) => {
+        const selectedCategory = selectedTab.dataset.skillTab;
+
+        skillTabs.forEach((tab) => {
+            const isSelected = tab === selectedTab;
+            tab.classList.toggle("is-active", isSelected);
+            tab.setAttribute("aria-selected", String(isSelected));
+            tab.tabIndex = isSelected ? 0 : -1;
+        });
+
+        skillPanels.forEach((panel) => {
+            const isSelected = panel.dataset.skillPanel === selectedCategory;
+            panel.hidden = !isSelected;
+            panel.classList.toggle("is-active", isSelected);
+        });
+
+        if (shouldFocus) {
+            selectedTab.focus();
+        }
+    };
+
+    skillTabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => activateSkillTab(tab));
+        tab.addEventListener("keydown", (event) => {
+            let nextIndex;
+
+            if (event.key === "ArrowRight") {
+                nextIndex = (index + 1) % skillTabs.length;
+            } else if (event.key === "ArrowLeft") {
+                nextIndex = (index - 1 + skillTabs.length) % skillTabs.length;
+            } else if (event.key === "Home") {
+                nextIndex = 0;
+            } else if (event.key === "End") {
+                nextIndex = skillTabs.length - 1;
+            } else {
+                return;
+            }
+
+            event.preventDefault();
+            activateSkillTab(skillTabs[nextIndex], true);
+        });
+    });
+
     const cardSelector = [
         ".project-card",
         ".service-card",
